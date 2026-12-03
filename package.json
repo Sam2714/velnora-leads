@@ -1,0 +1,9 @@
+{
+  "name": "velnora-leads",
+  "version": "1.0.0",
+  "description": "A zero-credit local lead-generation dashboard for marketing agencies.",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js", "check": "node --check server.js && node --check public/app.js" }
+}
